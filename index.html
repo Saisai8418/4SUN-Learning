@@ -4,49 +4,101 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>4SUN Learning — Ebooks for Children</title>
-  <meta name="description" content="Ebooks for children about AI, emotional management, psychology, discipline, money management, investing, and family values." />
+  <meta name="description" content="Ebooks for children about AI, emotional management, money, responsibility, and family values." />
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="hero">
+  <header class="site-header">
     <div class="container">
-      <h1>4SUN Learning</h1>
-      <p class="tagline">Ebooks for children about AI, emotions, money, responsibility, and family values.</p>
-      <p>
-        <a class="btn" href="README.md">Explore the ebooks &rarr;</a>
-        <a class="btn btn-outline" href="https://github.com/Saisai8418/4SUN-Learning">View on GitHub</a>
-      </p>
+      <div class="brand">
+        <img src="assets/logo.svg" alt="4SUN Learning logo" class="logo" />
+        <div>
+          <h1>4SUN Learning</h1>
+          <p class="tagline">Ebooks that teach AI, emotions, money, and life skills — ages 6–12</p>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#ebooks">Ebooks</a>
+        <a href="#about">About</a>
+        <a href="#contribute">Contribute</a>
+      </nav>
     </div>
   </header>
 
-  <main class="container">
-    <section class="features">
-      <h2>What you'll find</h2>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Stories that grow with your child</h2>
+        <p class="lead">Practical, story-driven ebooks dividing topics into age-appropriate categories (6–8, 9–10, 11–12). Each book includes illustrations and activity questions scored by points to encourage learning.</p>
+        <p class="actions">
+          <a class="btn" href="#ebooks">Browse ebooks</a>
+          <a class="btn btn-outline" href="https://github.com/Saisai8418/4SUN-Learning">View on GitHub</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="ebooks" class="container ebooks">
+      <h2>Age categories</h2>
+      <p class="muted">Choose a category to see curated ebooks and sample books.</p>
+      <div class="categories">
+        <a class="card" href="ebooks/6-8/sunny-and-robot.md">
+          <img src="assets/images/cover-sunny.svg" alt="Sunny and the Little Robot cover" />
+          <h3>Ages 6–8</h3>
+          <p>Friendly introductions to AI, emotions, and basic money concepts with large images and simple activities.</p>
+        </a>
+        <a class="card" href="ebooks/9-10/saving-stars.md">
+          <img src="assets/images/cover-saver.svg" alt="Saving Stars cover" />
+          <h3>Ages 9–10</h3>
+          <p>Stories with more complex lessons: responsible choices, saving, and understanding technology impacts.</p>
+        </a>
+        <a class="card" href="ebooks/11-12/feeling-bridge.md">
+          <img src="assets/images/cover-feelings.svg" alt="Feeling Bridge cover" />
+          <h3>Ages 11–12</h3>
+          <p>Deeper reflections: empathy, digital citizenship, introductory investing ideas, and decision-making.</p>
+        </a>
+      </div>
+
+      <h3 class="samples">Sample ebooks</h3>
+      <div class="sample-list">
+        <article class="sample">
+          <h4>Sunny and the Little Robot (Ages 6–8)</h4>
+          <p>A short illustrated story that explains what a friendly robot can do and how to work with it safely.</p>
+          <p><a href="ebooks/6-8/sunny-and-robot.md">Read sample »</a></p>
+        </article>
+        <article class="sample">
+          <h4>Saving Stars (Ages 9–10)</h4>
+          <p>A story about saving, goals, and making choices — includes activities scored by points.</p>
+          <p><a href="ebooks/9-10/saving-stars.md">Read sample »</a></p>
+        </article>
+        <article class="sample">
+          <h4>Feeling Bridge (Ages 11–12)</h4>
+          <p>Exploring emotions and online choices: scenarios, reflection prompts, and discussion points.</p>
+          <p><a href="ebooks/11-12/feeling-bridge.md">Read sample »</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About 4SUN Learning</h2>
+      <p>4SUN Learning creates short, illustrated ebooks that teach modern skills and values through stories and activities. Content is split into age categories so lessons and images match the child's reading level and maturity.</p>
       <ul>
-        <li>Friendly, age-appropriate stories about AI and technology</li>
-        <li>Emotional management and psychology for kids</li>
-        <li>Discipline, responsibility, trust, and gratitude</li>
-        <li>Money management, saving, and basic investing concepts</li>
-        <li>Respect, family, and social skills</li>
+        <li>Age-separated categories (6–8, 9–10, 11–12)</li>
+        <li>Illustrations included with each chapter</li>
+        <li>End-of-chapter activities and points-based questions to track progress</li>
+        <li>Open-source and community-driven — contribute on GitHub</li>
       </ul>
     </section>
 
-    <section class="about">
-      <h2>About 4SUN Learning</h2>
-      <p>4SUN Learning creates simple ebooks to teach children important life and modern skills in a gentle, story-driven way. The project is open-source — you can read, use, and contribute to the materials on GitHub.</p>
-      <p>If you'd like help turning this into a published site or GitHub Pages site, I can set that up for you.</p>
-    </section>
-
-    <section class="contact">
-      <h2>Get in touch</h2>
-      <p>Open an issue on the repository to suggest a new ebook or improvement.</p>
-      <p><a href="https://github.com/Saisai8418/4SUN-Learning/issues">Open an issue</a></p>
+    <section id="contribute" class="container contribute">
+      <h2>Contribute</h2>
+      <p>Want to add a book, illustration, or activity? Please open an issue or submit a pull request. See CONTRIBUTING.md for details on formatting and image sizes.</p>
+      <p><a class="btn" href="CONTRIBUTING.md">Read the guide</a> <a class="btn btn-outline" href="https://github.com/Saisai8418/4SUN-Learning/issues">Open an issue</a></p>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 4SUN Learning — Built with ♥ on GitHub</p>
+      <p>&copy; 2026 4SUN Learning — Built with ♥ by contributors. Replace the logo by uploading your logo to assets/logo.svg</p>
     </div>
   </footer>
 </body>
